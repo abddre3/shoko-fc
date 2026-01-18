@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shoko FC | FC Mobile eSports Company</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="images/shoko-logo.png" alt="Shoko FC Logo" style="width:130px;">
+  <div class="live-banner">
+    <div class="banner-text">
+  <h1>Shoko FC</h1>
+  <p>Trusted FC Mobile Account Marketplace & Competitive eSports Tournaments</p>
+    </div>
+  </div>
+</header>
+
+<section id="accounts-section">
+  <h2>Available Accounts</h2>
+  <div class="accounts" id="accounts"></div>
+
+  
+</section>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="accounts.html">Accounts</a>
+  <a href="reservation.html">Reservation</a>
+  <a href="updates.html">Updates</a>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="container">
+  <div class="card">
+    <h2>Welcome to Shoko FC</h2>
+
+    <p>
+      <strong>Shoko FC</strong> is a professional FC Mobile eSports company focused on
+      secure account trading and competitive online tournaments.
+    </p>
+
+    <p>
+      We operate with transparency, integrity, and respect for players.
+      Every account is verified and every transaction is handled professionally.
+    </p>
+  </div>
+</div>
+
+<!-- TRUST SECTION -->
+<div class="container">
+  <div class="card">
+    <h2>Why Players Trust Shoko FC</h2>
+
+    <ul>
+      <li>✔ Verified FC Mobile accounts only</li>
+      <li>✔ Secure buying & selling process</li>
+      <li>✔ No scam, no hidden information</li>
+      <li>✔ Fast WhatsApp customer support</li>
+      <li>✔ Fair-play tournament rules</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ACCOUNTS PREVIEW -->
+<div class="container">
+  <div class="card">
+    <h2>Available FC Mobile Accounts</h2>
+
+    <p>
+      Below are examples of FC Mobile accounts available for sale.
+      Account details such as OVR, squad quality, and value are clearly shown.
+    </p>
+
+    <div style="display:flex; gap:25px; flex-wrap:wrap; margin-top:20px;">
+      <div>
+        <img src="images/account2.png" style="width:300px; border-radius:12px;">
+        <p><strong>High OVR Account</strong><br>Verified & Ready</p>
+      </div>
+
+      <div>
+        <img src="images/account1.png" style="width:300px; border-radius:12px;">
+        <p><strong>Mid OVR Account</strong><br>Great Value</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Shoko FC | Professional FC Mobile eSports Brand
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp"
+   href="https://wa.me/2348061486004"
+   target="_blank">
+  Buy Now on WhatsApp
+</a>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  var gallery = document.getElementById("gallery");
+  var galleryData = JSON.parse(localStorage.getItem("gallery")) || [];
+
+  galleryData.forEach(function (src) {
+    var div = document.createElement("div");
+    div.className = "gallery-item";
+
+    var img = document.createElement("img");
+    img.src = src;
+    img.onclick = function () {
+      openLightbox(src);
+    };
+
+    var watermark = document.createElement("span");
+    watermark.className = "watermark";
+    watermark.textContent = "Shoko FC";
+
+    div.appendChild(img);
+    div.appendChild(watermark);
+    gallery.appendChild(div);
+  });
+
+});
+</script>
+</body>
+</html>
